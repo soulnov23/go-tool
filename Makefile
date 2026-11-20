@@ -19,7 +19,7 @@ example:
 	go run ./pkg/errors/generator -source ./pkg/errors/example/common.yaml,./pkg/errors/example/errors.yaml -destination ./pkg/errors/example/errors.go -package errors
 
 escape:
-	go build -gcflags "$(ESCAPE_GCFLAGS)" -o /dev/null ${SRC}
+	go build -gcflags "$(ESCAPE_GCFLAGS)" -o /dev/null ./...
 
 test:
 	go test -v -count 1 -race -timeout 1s ./...
