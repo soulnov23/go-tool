@@ -23,6 +23,7 @@
             "Bash(sudo:*)"
         ]
     },
+    "autoCompactWindow": 1000000,
     "model": "claude-opus-5-5[1m]",
     "alwaysThinkingEnabled": true,
     "effortLevel": "xhigh",
