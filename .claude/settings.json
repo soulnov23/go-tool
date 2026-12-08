@@ -27,6 +27,7 @@
     "model": "claude-opus-5-5[1m]",
     "alwaysThinkingEnabled": true,
     "effortLevel": "xhigh",
+    "workflowSizeGuideline": "small",
     "statusLine": {
         "type": "command",
         "command": ".claude/statusline.sh"
