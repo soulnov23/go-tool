@@ -163,9 +163,9 @@
     ],
     "protobuf.protoc.path": "/usr/local/bin/protoc",
     //显示子文件夹的git
-    "git-graph.maxDepthOfRepoSearch": 3,
-    "git-graph.date.format": "ISO Date & Time",
-    "git-graph.showStatusBarItem": true,
+    "git-graph-rs.maxDepthOfRepoSearch": 3,
+    "git-graph-rs.date.format": "ISO Date & Time",
+    "git-graph-rs.showStatusBarItem": true,
     //编辑器窗口
     "window.title": "${dirty}${separator}${folderName}",
     "window.titleBarStyle": "custom",
