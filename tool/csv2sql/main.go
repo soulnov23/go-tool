@@ -21,12 +21,19 @@ var (
 
 // csv2sql -csv tmp.csv -sql tmp.sql -table database.table
 func main() {
+	if args := os.Args[1:]; len(args) == 1 && args[0] == "version" {
+		fmt.Printf("go version: %s\n", goVersion)
+		fmt.Printf("git branch: %s\n", gitBranch)
+		fmt.Printf("git commit id: %s\n", gitCommitID)
+		fmt.Printf("git commit time: %s\n", gitCommitTime)
+		fmt.Printf("git commit author: %s\n", gitCommitAuthor)
+		return
+	}
+
 	// 定义需要解析的命令行参数
-	var version bool
 	var csvPath string
 	var sqlPath string
 	var tableName string
-	flag.BoolVar(&version, "version", false, "show tool version")
 	flag.StringVar(&csvPath, "csv", "tmp.csv", "csv file path")
 	flag.StringVar(&sqlPath, "sql", "tmp.sql", "sql file path")
 	flag.StringVar(&tableName, "table", "tmp", "table name")
@@ -35,14 +42,6 @@ func main() {
 	// 命令行参数都不匹配，打印help
 	if flag.NFlag() == 0 {
 		flag.Usage()
-		return
-	}
-	if version {
-		fmt.Printf("go version: %s\n", goVersion)
-		fmt.Printf("git branch: %s\n", gitBranch)
-		fmt.Printf("git commit id: %s\n", gitCommitID)
-		fmt.Printf("git commit time: %s\n", gitCommitTime)
-		fmt.Printf("git commit author: %s\n", gitCommitAuthor)
 		return
 	}
 
