@@ -3,9 +3,18 @@ package main
 import (
 	_ "embed"
 	"encoding/json"
+	"fmt"
 	"log"
 	"os"
 	"path/filepath"
+)
+
+var (
+	goVersion       string
+	gitBranch       string
+	gitCommitID     string
+	gitCommitTime   string
+	gitCommitAuthor string
 )
 
 //go:embed .clangd
@@ -25,6 +34,16 @@ type compileCommand struct {
 }
 
 func main() {
+	// 不使用flag解析，避免任意参数被flag拒绝，只单独识别-version
+	if len(os.Args) == 2 && (os.Args[1] == "-version" || os.Args[1] == "--version") {
+		fmt.Printf("go version: %s\n", goVersion)
+		fmt.Printf("git branch: %s\n", gitBranch)
+		fmt.Printf("git commit id: %s\n", gitCommitID)
+		fmt.Printf("git commit time: %s\n", gitCommitTime)
+		fmt.Printf("git commit author: %s\n", gitCommitAuthor)
+		return
+	}
+
 	log.SetFlags(0)
 	log.SetPrefix("\033[1;32m[clangdinit]\033[m ")
 
