@@ -58,10 +58,8 @@ func main() {
 	}
 
 	// 刷新.clangd
-	if len(os.Args) <= 1 {
-		if err := refreshClangdConfig(cwd); err != nil {
-			log.Fatalf("❌ 刷新.clangd失败: %v", err)
-		}
+	if err := refreshClangdConfig(cwd); err != nil {
+		log.Fatalf("❌ 刷新.clangd失败: %v", err)
 	}
 }
 
