@@ -24,6 +24,9 @@ escape:
 test:
 	go test -v -count 1 -race -timeout 1s ./...
 
+tool:
+	${MAKE} -C ./tool
+
 # go env GOCACHE
 # go env GOMODCACHE
 # go clean ${PRINT} -i -cache -testcache -modcache -fuzzcache
@@ -40,6 +43,6 @@ docker:
 	docker build -t go-tool:latest .
 	docker run --rm -it --entrypoint /bin/bash go-tool:latest
 
-.PHONY: all debug release errors example escape test clean chmod docker
+.PHONY: all debug release errors example escape test tool clean chmod docker
 
 .DEFAULT_GOAL := all
