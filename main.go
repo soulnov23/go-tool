@@ -27,7 +27,7 @@ func main() {
 	}()
 
 	if args := os.Args[1:]; len(args) == 1 && args[0] == "version" {
-		fmt.Printf("go version: %s\n", goVersion)
+		fmt.Printf("%s\n", goVersion)
 		fmt.Printf("git branch: %s\n", gitBranch)
 		fmt.Printf("git commit id: %s\n", gitCommitID)
 		fmt.Printf("git commit time: %s\n", gitCommitTime)
