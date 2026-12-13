@@ -12,10 +12,10 @@ import (
 var clangdConfig []byte
 
 var drivers = map[string]string{
-	".c":   "clang",
-	".cc":  "clang++",
-	".cpp": "clang++",
-	".cxx": "clang++",
+	".c":   "/usr/bin/clang",
+	".cc":  "/usr/bin/clang++",
+	".cpp": "/usr/bin/clang++",
+	".cxx": "/usr/bin/clang++",
 }
 
 type compileCommand struct {
