@@ -4,13 +4,13 @@ SRC := ./
 BIN := ./build/bin/go-tool
 
 all:
-	${CGO} go build ${PRINT} -ldflags "$(VERSION_LDFLAGS)" -o ${BIN} ${SRC}
+	$(CGO) go build $(GO_BUILD_FLAGS) -ldflags "$(VERSION_LDFLAGS)" -o $(BIN) $(SRC)
 
 debug:
-	${CGO} go build ${PRINT} -ldflags "$(VERSION_LDFLAGS)" -gcflags "$(DEBUG_GCFLAGS)" -o ${BIN} ${SRC}
+	$(CGO) go build $(GO_BUILD_FLAGS) -ldflags "$(VERSION_LDFLAGS)" -gcflags "$(DEBUG_GCFLAGS)" -o $(BIN) $(SRC)
 
 release:
-	${CGO} go build ${PRINT} -ldflags "$(VERSION_LDFLAGS) $(RELEASE_LDFLAGS)" -o ${BIN} ${SRC}
+	$(CGO) go build $(GO_BUILD_FLAGS) -ldflags "$(VERSION_LDFLAGS) $(RELEASE_LDFLAGS)" -o $(BIN) $(SRC)
 
 errors:
 	protoc --proto_path ./pkg/errors --go_out paths=source_relative:./pkg/errors --validate_out lang=go,paths=source_relative:./pkg/errors errors.proto
@@ -25,13 +25,13 @@ test:
 	go test -v -count 1 -race -timeout 1s ./...
 
 tool:
-	${MAKE} -C ./tool
+	$(MAKE) -C ./tool
 
 # go env GOCACHE
 # go env GOMODCACHE
-# go clean ${PRINT} -i -cache -testcache -modcache -fuzzcache
+# go clean $(GO_BUILD_FLAGS) -i -cache -testcache -modcache -fuzzcache
 clean:
-	rm -rf ${BIN}
+	rm -rf $(BIN)
 
 # (644)rw-r--r--
 # (755)rwxr-xr-x

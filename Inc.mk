@@ -3,7 +3,7 @@ CGO := CGO_ENABLED=0
 
 # -v编译包时打印包的名称
 # -x打印命令
-PRINT := -v -x
+GO_BUILD_FLAGS := -v -x
 
 # 使用go tool compile查看-gcflags传递给编译器的参数
 # -N禁用优化
@@ -22,6 +22,8 @@ RELEASE_LDFLAGS := -w -s
 
 # -m打印优化策略，编译器优化技术确定变量是否需要在堆上分配内存
 ESCAPE_GCFLAGS := -m
+
+GO_INSTALL_DIR = $(or $(shell go env GOBIN),$(shell go env GOPATH)/bin)
 
 # 版本信息通过-ldflags -X注入到main包变量中
 VERSION_LDFLAGS := -X 'main.goVersion=$(shell go version)' \
