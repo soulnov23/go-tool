@@ -35,6 +35,7 @@
     "enabledPlugins": {
         "gopls-lsp@claude-plugins-official": true
     },
+    "tui": "fullscreen",
     "language": "简体中文",
     "autoMemoryEnabled": false,
     "editorMode": "normal",
