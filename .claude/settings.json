@@ -40,5 +40,6 @@
     "autoMemoryEnabled": false,
     "editorMode": "normal",
     "verbose": true,
-    "preferredNotifChannel": "auto"
+    "preferredNotifChannel": "auto",
+    "skipWorkflowUsageWarning": true
 }
