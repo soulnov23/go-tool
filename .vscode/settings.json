@@ -75,7 +75,7 @@
         "editor.defaultFormatter": "xaver.clang-format"
     },
     //workbench选项
-    "workbench.colorTheme": "Default Dark+",
+    "workbench.colorTheme": "Dark+",
     "workbench.editor.enablePreview": false,
     "workbench.tree.renderIndentGuides": "always",
     "workbench.view.alwaysShowHeaderActions": true,
@@ -86,7 +86,7 @@
     //clangd选项
     "clangd.path": "/usr/bin/clangd",
     "clangd.arguments": [
-        "--resource-dir=/usr/lib/clang/17",
+        "--resource-dir=/usr/lib/clang/22",
         "--background-index-priority=normal",
         "--limit-references=0",
         "-j=16",
