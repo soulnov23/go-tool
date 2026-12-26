@@ -150,6 +150,7 @@ function shellfmt() {
 }
 
 # ./deploy.sh clang 23.1.0
+# dnf install clang-tools-extra
 function clang() {
     mkdir -p tmp
     cd tmp
