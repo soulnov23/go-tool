@@ -157,25 +157,5 @@
     {
         "key": "ctrl+g",
         "command": "workbench.action.gotoLine"
-    },
-    {
-        "key": "alt+t",
-        "command": "-workbench.action.chat.focusQuestionCarouselTerminal",
-        "when": "chatHasQuestionCarousel && chatQuestionCarouselHasTerminal && inChat && inChatQuestionCarousel"
-    },
-    {
-        "key": "alt+t",
-        "command": "-workbench.action.chat.toggleThinkingContentAccessibleView",
-        "when": "accessibleViewIsShown && chatIsEnabled && accessibleViewCurrentProviderId == 'panelChat'"
-    },
-    {
-        "key": "alt+t",
-        "command": "workbench.action.copyEditorToNewWindow",
-        "when": "activeEditor"
-    },
-    {
-        "key": "ctrl+k o",
-        "command": "-workbench.action.copyEditorToNewWindow",
-        "when": "activeEditor"
     }
 ]
