@@ -104,7 +104,7 @@
         "*.log.*": "jsonc",
         "*.tterm*": "jsonc"
     },
-    // 设置远程窗口默认打开路径
+    // 设置远程窗口默认打开路径/root/.vscode-server/data/Machine/settings.json
     "files.dialog.defaultPath": "/data/home/project",
     //git选项
     "git.enableSmartCommit": true,
