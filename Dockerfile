@@ -1,6 +1,9 @@
-FROM centos:latest
+FROM rockylinux:10
 
-RUN yum update -y && yum -y install vim grep iputils net-tools telnet procps-ng htop lsof curl wget tcpdump strace lrzsz && yum clean all
+RUN dnf -y update && \
+    dnf -y install epel-release && \
+    dnf -y install vim grep iputils net-tools telnet procps-ng htop lsof curl wget tcpdump strace lrzsz && \
+    dnf clean all
 
 COPY ./build/bin/ /app/bin/
 COPY ./build/conf/ /app/conf/
