@@ -104,6 +104,8 @@
         "*.log.*": "jsonc",
         "*.tterm*": "jsonc"
     },
+    // 设置远程窗口默认打开路径
+    "files.dialog.defaultPath": "/data/home/project",
     //git选项
     "git.enableSmartCommit": true,
     "git.confirmSync": false,
