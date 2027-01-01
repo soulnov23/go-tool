@@ -1,0 +1,56 @@
+{
+    "env": {
+        "CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL": "1",
+        "CLAUDE_CODE_AUTO_CONNECT_IDE": "0",
+        "ANTHROPIC_BASE_URL": "https://tokenhub.tencentmaas.com",
+        "ANTHROPIC_AUTH_TOKEN": "",
+        "ANTHROPIC_MODEL": "deepseek/deepseek-flash",
+        "ANTHROPIC_DEFAULT_OPUS_MODEL": "deepseek/deepseek-flash",
+        "ANTHROPIC_DEFAULT_FABLE_MODEL": "deepseek/deepseek-flash",
+        "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek/deepseek-flash",
+        "ANTHROPIC_DEFAULT_HAIKU_MODEL": "deepseek/deepseek-flash",
+        "CLAUDE_CODE_SUBAGENT_MODEL": "deepseek/deepseek-flash",
+        "CLAUDE_CODE_EFFORT_LEVEL": "max",
+        "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "786432",
+        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+    },
+    "skipWebFetchPreflight": true,
+    "permissions": {
+        "defaultMode": "acceptEdits",
+        "additionalDirectories": [
+            "/tmp"
+        ],
+        "allow": [
+            "WebFetch",
+            "WebSearch",
+            "Read",
+            "Bash",
+            "Task",
+            "Agent",
+            "Skill"
+        ],
+        "deny": [
+            "Bash(rm:*)",
+            "Bash(rmdir:*)",
+            "Bash(sudo:*)"
+        ]
+    },
+    "theme": "auto",
+    "alwaysThinkingEnabled": true,
+    "workflowSizeGuideline": "small",
+    "statusLine": {
+        "type": "command",
+        "command": ".claude/statusline.sh"
+    },
+    "enabledPlugins": {
+        "gopls-lsp@claude-plugins-official": true,
+        "clangd-lsp@claude-plugins-official": true
+    },
+    "tui": "fullscreen",
+    "language": "简体中文",
+    "autoMemoryEnabled": false,
+    "editorMode": "normal",
+    "verbose": true,
+    "preferredNotifChannel": "auto",
+    "skipWorkflowUsageWarning": true
+}
