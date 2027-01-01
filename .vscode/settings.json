@@ -131,6 +131,8 @@
     "terminal.integrated.scrollback": 5000,
     "terminal.integrated.wordSeparators": " `~!@#$%^&*()-=+[{]}\\\\|;:'\\\",.<>/?",
     "terminal.integrated.initialHint": false,
+    //cpp选项
+    "C_Cpp.intelliSenseEngine": "disabled",
     //go选项
     "go.diagnostic.vulncheck": "Imports",
     "go.toolsManagement.autoUpdate": true,
