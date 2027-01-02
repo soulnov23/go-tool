@@ -143,10 +143,18 @@ function markitdown() {
     rm -rf tmp
 }
 
-# ./deploy.sh shellfmt
-function shellfmt() {
+# ./deploy.sh scripts
+function scripts() {
     go install mvdan.cc/sh/v3/cmd/shfmt@latest
     ln -sf $(pwd)/shellfmt.sh ${GOPATH}/bin/shellfmt
+    ln -sf $(pwd)/vscode.sh ${GOPATH}/bin/vscode
+    ln -sf $(pwd)/goinit.sh ${GOPATH}/bin/goinit
+    ln -sf $(pwd)/gowork.sh ${GOPATH}/bin/gowork
+    ln -sf $(pwd)/golist.sh ${GOPATH}/bin/golist
+    ln -sf $(pwd)/gotidy.sh ${GOPATH}/bin/gotidy
+    ln -sf $(pwd)/chmodinit.sh ${GOPATH}/bin/chmodinit
+    ln -sf $(pwd)/githubinit.sh ${GOPATH}/bin/githubinit
+    ln -sf $(pwd)/gittag.sh ${GOPATH}/bin/gittag
 }
 
 # ./deploy.sh clang 23.1.0
@@ -163,46 +171,6 @@ function clang() {
     chmod +x /usr/bin/clang-format /usr/bin/clang-tidy
     cd ..
     rm -rf tmp
-}
-
-# ./deploy.sh vscode
-function vscode() {
-    ln -sf $(pwd)/vscode.sh ${GOPATH}/bin/vscode
-}
-
-# ./deploy.sh goinit
-function goinit() {
-    ln -sf $(pwd)/goinit.sh ${GOPATH}/bin/goinit
-}
-
-# ./deploy.sh gowork
-function gowork() {
-    ln -sf $(pwd)/gowork.sh ${GOPATH}/bin/gowork
-}
-
-# ./deploy.sh golist
-function golist() {
-    ln -sf $(pwd)/golist.sh ${GOPATH}/bin/golist
-}
-
-# ./deploy.sh gotidy
-function gotidy() {
-    ln -sf $(pwd)/gotidy.sh ${GOPATH}/bin/gotidy
-}
-
-# ./deploy.sh chmodinit
-function chmodinit() {
-    ln -sf $(pwd)/chmodinit.sh ${GOPATH}/bin/chmodinit
-}
-
-# ./deploy.sh githubinit
-function githubinit() {
-    ln -sf $(pwd)/githubinit.sh ${GOPATH}/bin/githubinit
-}
-
-# ./deploy.sh gittag
-function gittag() {
-    ln -sf $(pwd)/gittag.sh ${GOPATH}/bin/gittag
 }
 
 # ./deploy.sh backuproot [verbose]
@@ -267,35 +235,11 @@ main() {
         markitdown)
             markitdown $2
             ;;
-        shellfmt)
-            shellfmt
+        scripts)
+            scripts
             ;;
         clang)
             clang $2
-            ;;
-        vscode)
-            vscode
-            ;;
-        goinit)
-            goinit
-            ;;
-        gowork)
-            gowork
-            ;;
-        golist)
-            golist
-            ;;
-        gotidy)
-            gotidy
-            ;;
-        chmodinit)
-            chmodinit
-            ;;
-        githubinit)
-            githubinit
-            ;;
-        gittag)
-            gittag
             ;;
         backuproot)
             backuproot $2
