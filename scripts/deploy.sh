@@ -155,6 +155,8 @@ function scripts() {
     ln -sf $(pwd)/chmodinit.sh ${GOPATH}/bin/chmodinit
     ln -sf $(pwd)/githubinit.sh ${GOPATH}/bin/githubinit
     ln -sf $(pwd)/gittag.sh ${GOPATH}/bin/gittag
+    ln -sf $(pwd)/deepseek_models.sh ${GOPATH}/bin/deepseek_models
+    ln -sf $(pwd)/deepseek_balance.sh ${GOPATH}/bin/deepseek_balance
 }
 
 # ./deploy.sh clang 23.1.0
